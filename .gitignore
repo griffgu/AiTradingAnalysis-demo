@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+
+# Virtual environment
+.venv/
+
+# Database and logs (local runtime data)
+db/
+logs/
+notes/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Claude Code
+.claude/
+
+# macOS
+.DS_Store

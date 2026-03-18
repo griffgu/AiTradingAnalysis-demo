@@ -1,0 +1,15 @@
+# Core async framework
+aiohttp>=3.9
+
+# Anthropic SDK
+anthropic>=0.28
+
+# Data / indicators
+pandas>=2.2
+numpy>=1.26
+
+# Configuration
+python-dotenv>=1.0
+
+# Timezone handling (stdlib zoneinfo requires tzdata on some platforms)
+tzdata
